@@ -1,6 +1,6 @@
 # Builds "DS3 Pause v<version>.zip" laid out exactly like the DS3 Game folder:
 # players extract everything straight into DARK SOULS III\Game.
-param([string]$Version = "1.1")
+param([string]$Version = "1.1a")
 $ErrorActionPreference = "Stop"
 $root = Split-Path $PSScriptRoot -Parent
 $stage = Join-Path $root "dist\stage"
@@ -25,7 +25,7 @@ $tmp = Join-Path $stage "readme.tmp"
 [IO.File]::WriteAllText($tmp, $combined)
 Write-Crlf $tmp (Join-Path $stage "DS3 Pause - READ ME.txt")
 Remove-Item $tmp
-Write-Crlf (Join-Path $root "THIRD_PARTY.txt") (Join-Path $stage "THIRD_PARTY.txt")
+Write-Crlf (Join-Path $root "THIRD_PARTY.txt") (Join-Path $stage "DS3 Pause - THIRD PARTY.txt")
 
 Compress-Archive -Path (Join-Path $stage "*") -DestinationPath $zip -Force
 Remove-Item -Recurse -Force $stage

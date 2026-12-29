@@ -1,4 +1,4 @@
-DS3 PAUSE v1.1
+DS3 PAUSE v1.1a
 A real pause button for Dark Souls III. Offline only.
 https://github.com/RetchERez/DS3-Pause
 
@@ -46,6 +46,7 @@ Delete these files from the Game folder:
     DS3 Pause.exe
     DS3 Pause.ini, DS3 Pause.log  (if present)
     DS3 Pause - READ ME.txt
+    DS3 Pause - THIRD PARTY.txt
 
 
 ALREADY USING ANOTHER dinput8.dll MOD?
@@ -69,6 +70,10 @@ on GitHub.
 
 CHANGELOG
 ---------
+v1.1a
+  - Added the license notices of the open source code DS3 Pause is built with.
+    The program is the same as v1.1.
+
 v1.1
   - Controller combo (Back + Start) now needs a short hold (a quarter second)
     before letting go pauses, so a brief accidental press can't pause the game.

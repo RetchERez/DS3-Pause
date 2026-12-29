@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1a — 2026-12-29
+
+- Added the license notices of the open source code DS3 Pause is built with
+  (`THIRD_PARTY.txt`). The program is the same as v1.1.
+
 ## v1.1 — 2026-11-16
 
 - **Controller combo needs a short hold:** Back+Start must be held for at least a quarter second
