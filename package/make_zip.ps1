@@ -25,6 +25,7 @@ $tmp = Join-Path $stage "readme.tmp"
 [IO.File]::WriteAllText($tmp, $combined)
 Write-Crlf $tmp (Join-Path $stage "DS3 Pause - READ ME.txt")
 Remove-Item $tmp
+Write-Crlf (Join-Path $root "THIRD_PARTY.txt") (Join-Path $stage "THIRD_PARTY.txt")
 
 Compress-Archive -Path (Join-Path $stage "*") -DestinationPath $zip -Force
 Remove-Item -Recurse -Force $stage
