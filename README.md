@@ -5,6 +5,10 @@ A real pause button for Dark Souls III, **offline only**.
 Press **Pause/Break** (or hold **Back+Start** on a controller, then let go) and the whole game
 freezes: enemies, timers, physics, music and sound. Press it again to continue.
 
+<p align="center">
+<img src="images/screenshot-1.jpg" alt="DS3 Pause" width="70%">
+</p>
+
 ## Install
 
 Download **`DS3 Pause v1.1a.zip`** from Releases and extract everything in it into your game
